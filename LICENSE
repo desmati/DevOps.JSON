@@ -1,0 +1,72 @@
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
+
+Copyright (C) 2025 Mohammad Hossein Dokht Esmati (desmati@gmail.com)
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+================================================================================
+
+ADDITIONAL COMMERCIAL USE RESTRICTION
+
+This software is dual-licensed:
+
+1. OPEN SOURCE USE (AGPL-3.0):
+   - You may use, modify, and distribute this software under the terms of
+     the GNU Affero General Public License v3.0
+   - Any derivative work or project that uses any part of this code MUST
+     also be licensed under AGPL-3.0 or a compatible copyleft license
+   - You MUST make your source code publicly available
+   - You MUST preserve this copyright notice in all copies
+
+2. COMMERCIAL USE:
+   - Commercial use of this software or any part of its code requires
+     explicit written permission from the copyright holder
+   - Contact: desmati@gmail.com
+   - Permission may be granted for free, temporarily, or require payment
+     at the sole discretion of the copyright holder
+   - "Commercial use" includes but is not limited to:
+     * Use in proprietary/closed-source software
+     * Use in commercial products or services
+     * Use by commercial entities for internal purposes
+     * Sale or licensing of derivative works
+
+DEFINITION OF "USE":
+Using any part of this code, including but not limited to:
+- Copying code snippets
+- Adapting algorithms or logic
+- Incorporating modules or components
+- Using the compiled extension in commercial projects
+- Creating derivative works
+
+All such uses are subject to the copyleft requirement unless explicit
+commercial permission has been granted.
+
+================================================================================
+
+For the complete text of the GNU Affero General Public License v3.0,
+visit: https://www.gnu.org/licenses/agpl-3.0.txt
+
+================================================================================
+
+IMPORTANT NOTICE TO USERS:
+
+If you use this software or any part of its code in your project:
+
+1. Your ENTIRE project must be licensed under AGPL-3.0 or compatible
+2. You MUST publish your source code publicly
+3. You MUST include this license and copyright notice
+4. For commercial/proprietary use, contact desmati@gmail.com
+
+Failure to comply with these terms is a violation of copyright law.

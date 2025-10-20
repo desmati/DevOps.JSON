@@ -1,0 +1,123 @@
+{
+  "project": "Sample Project",
+  "version": "1.0.0",
+  "lastUpdated": "2025-10-20",
+  "lanes": [
+    "TODO",
+    "DOING",
+    "DONE"
+  ],
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "title": "Setup Project Infrastructure",
+      "description": "Initialize the project with necessary configuration and dependencies",
+      "status": "DONE",
+      "priority": "HIGH",
+      "estimatedHours": 8,
+      "tags": [
+        "setup",
+        "infrastructure"
+      ],
+      "subtasks": [
+        {
+          "id": "TASK-001-1",
+          "title": "Create project structure",
+          "description": "Setup folder structure and basic files",
+          "completed": true
+        },
+        {
+          "id": "TASK-001-2",
+          "title": "Configure build system",
+          "description": "Setup build tools and scripts",
+          "completed": true
+        }
+      ],
+      "dependencies": [],
+      "blockers": []
+    },
+    {
+      "id": "TASK-002",
+      "title": "Implement Core Features",
+      "description": "Develop the main functionality of the application",
+      "status": "DOING",
+      "priority": "CRITICAL",
+      "estimatedHours": 24,
+      "tags": [
+        "development",
+        "features"
+      ],
+      "subtasks": [
+        {
+          "id": "TASK-002-1",
+          "title": "Design API",
+          "description": "Create API specification",
+          "completed": true
+        },
+        {
+          "id": "TASK-002-2",
+          "title": "Implement business logic",
+          "description": "Code the core functionality",
+          "completed": false
+        },
+        {
+          "id": "TASK-002-3",
+          "title": "Add error handling",
+          "description": "Implement comprehensive error handling",
+          "completed": false
+        }
+      ],
+      "dependencies": [
+        "TASK-001"
+      ],
+      "blockers": []
+    },
+    {
+      "id": "TASK-003",
+      "title": "Write Documentation",
+      "description": "Create user and developer documentation",
+      "status": "TODO",
+      "priority": "MEDIUM",
+      "estimatedHours": 12,
+      "tags": [
+        "documentation"
+      ],
+      "subtasks": [
+        {
+          "id": "TASK-003-1",
+          "title": "Write README",
+          "description": "Create comprehensive README file",
+          "completed": false
+        },
+        {
+          "id": "TASK-003-2",
+          "title": "Add API documentation",
+          "description": "Document all API endpoints",
+          "completed": false
+        }
+      ],
+      "dependencies": [
+        "TASK-002"
+      ],
+      "blockers": []
+    }
+  ],
+  "statistics": {
+    "totalTasks": 3,
+    "totalSubtasks": 7,
+    "totalEstimatedHours": 44,
+    "todoCount": 1,
+    "doingCount": 1,
+    "doneCount": 1,
+    "completedSubtasks": 2,
+    "progressPercentage": 28.57,
+    "hoursInvested": 8,
+    "hoursRemaining": 36
+  },
+  "notes": [
+    "This is a sample DevOps.JSON file",
+    "Edit tasks by modifying this file or using the UI",
+    "Use lane filters to organize your work",
+    "Track your progress with the statistics dashboard"
+  ]
+}
